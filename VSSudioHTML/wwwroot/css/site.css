@@ -1,6 +1,5 @@
 html {
   font-size: 14px;
-}
 
 @media (min-width: 768px) {
   html {
@@ -19,4 +18,9 @@ html {
 
 body {
   margin-bottom: 60px;
+}
+
+#sliding-text {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: darkblue
 }

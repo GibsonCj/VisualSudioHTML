@@ -1,4 +1,15 @@
-﻿// Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
-// for details on configuring this project to bundle and minify static web assets.
+﻿const textElement = document.getElementById('sliding-text');
 
-// Write your JavaScript code.
+textElement.animate(
+    [
+        // Starting state (off-screen to the left)
+        { transform: 'translateX(-100vw)', opacity: 0 },
+        // Ending state (natural position)
+        { transform: 'translateX(0)', opacity: 1 }
+    ],
+    {
+        duration: 1000,      // Animation length in milliseconds (1 second)
+        easing: 'ease-out',  // Starts fast and slows down smoothly
+        fill: 'forwards'     // Keeps the text at its final position
+    }
+);
